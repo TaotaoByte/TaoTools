@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T11:42:44.758Z",
+  "generatedAt": "2026-12-14T17:36:02.516Z",
   "note": "本文件由 scripts/fetch-leaderboards.mjs 自动生成，请勿手工编辑。GitHub Actions 每周自动刷新；本地可运行 npm run update:leaderboards。",
   "sources": [
     {
       "key": "lmarena",
       "label": "LMArena 官方榜",
       "ok": true,
-      "ms": 242,
+      "ms": 344,
       "boards": [
         "lmarena-overall",
         "lmarena-chinese",
@@ -17,7 +17,7 @@
       "key": "openrouter",
       "label": "OpenRouter 智能指数",
       "ok": true,
-      "ms": 66,
+      "ms": 85,
       "boards": [
         "openrouter-intelligence"
       ]
@@ -27,7 +27,7 @@
       "label": "Artificial Analysis",
       "ok": false,
       "error": "未能在载荷中定位含 intelligenceIndex 的 models 数组",
-      "ms": 97,
+      "ms": 229,
       "boards": [
         "aa-intelligence"
       ]
@@ -36,7 +36,7 @@
       "key": "swebench",
       "label": "SWE-bench Verified",
       "ok": true,
-      "ms": 118,
+      "ms": 211,
       "boards": [
         "swebench-verified"
       ]
@@ -46,7 +46,7 @@
       "label": "LiveBench",
       "ok": false,
       "error": "HTTP 404 Not Found",
-      "ms": 210,
+      "ms": 296,
       "boards": [
         "livebench"
       ]
@@ -1201,6 +1201,16 @@
         },
         {
           "rank": 2,
+          "model": "GPT-6.3 Astra",
+          "slug": "openai/gpt-6.3-astra",
+          "vendor": "OpenAI",
+          "score": 64,
+          "context": 1050000,
+          "priceIn": 8,
+          "priceOut": 40
+        },
+        {
+          "rank": 3,
           "model": "Gemini 4 Neon",
           "slug": "google/gemini-4-neon",
           "vendor": "Google",
@@ -1210,7 +1220,7 @@
           "priceOut": 15
         },
         {
-          "rank": 3,
+          "rank": 4,
           "model": "GPT-6.2 Astra",
           "slug": "openai/gpt-6.2-astra",
           "vendor": "OpenAI",
@@ -1220,7 +1230,7 @@
           "priceOut": 40
         },
         {
-          "rank": 4,
+          "rank": 5,
           "model": "Gemini 4 Carbon",
           "slug": "google/gemini-4-carbon",
           "vendor": "Google",
@@ -1230,7 +1240,7 @@
           "priceOut": 20
         },
         {
-          "rank": 5,
+          "rank": 6,
           "model": "Claude Opus 5.5",
           "slug": "anthropic/claude-opus-5.5",
           "vendor": "Anthropic",
@@ -1240,7 +1250,7 @@
           "priceOut": 20
         },
         {
-          "rank": 6,
+          "rank": 7,
           "model": "GPT-6.2 Sol",
           "slug": "openai/gpt-6.2-sol",
           "vendor": "OpenAI",
@@ -1250,7 +1260,7 @@
           "priceOut": 10
         },
         {
-          "rank": 7,
+          "rank": 8,
           "model": "GPT-6 Astra",
           "slug": "openai/gpt-6-astra",
           "vendor": "OpenAI",
@@ -1260,7 +1270,7 @@
           "priceOut": 50
         },
         {
-          "rank": 8,
+          "rank": 9,
           "model": "GPT-6.1 Sol",
           "slug": "openai/gpt-6.1-sol",
           "vendor": "OpenAI",
@@ -1270,7 +1280,7 @@
           "priceOut": 10
         },
         {
-          "rank": 9,
+          "rank": 10,
           "model": "Claude Sonnet 5.5",
           "slug": "anthropic/claude-sonnet-5.5",
           "vendor": "Anthropic",
@@ -1280,7 +1290,7 @@
           "priceOut": 10
         },
         {
-          "rank": 10,
+          "rank": 11,
           "model": "Gemini 4 Hydrogen",
           "slug": "google/gemini-4-hydrogen",
           "vendor": "Google",
@@ -1290,7 +1300,7 @@
           "priceOut": 7.5
         },
         {
-          "rank": 11,
+          "rank": 12,
           "model": "GPT-6.1 Terra",
           "slug": "openai/gpt-6.1-terra",
           "vendor": "OpenAI",
@@ -1300,7 +1310,7 @@
           "priceOut": 5
         },
         {
-          "rank": 12,
+          "rank": 13,
           "model": "Gemini 4 Argon",
           "slug": "google/gemini-4-argon",
           "vendor": "Google",
@@ -1310,7 +1320,7 @@
           "priceOut": 20
         },
         {
-          "rank": 13,
+          "rank": 14,
           "model": "Claude Fable 5.1",
           "slug": "anthropic/claude-fable-5.1",
           "vendor": "Anthropic",
@@ -1320,7 +1330,7 @@
           "priceOut": 50
         },
         {
-          "rank": 14,
+          "rank": 15,
           "model": "MiniMax M4",
           "slug": "minimax/minimax-m4",
           "vendor": "MiniMax",
@@ -1330,17 +1340,17 @@
           "priceOut": 3.1
         },
         {
-          "rank": 15,
+          "rank": 16,
           "model": "Kimi K3.1 Pro",
           "slug": "moonshotai/kimi-k3.1-pro",
           "vendor": "月之暗面",
           "score": 47,
           "context": 1048576,
-          "priceIn": 0.253,
+          "priceIn": 0.21,
           "priceOut": 8.1
         },
         {
-          "rank": 16,
+          "rank": 17,
           "model": "Muse Wonder",
           "slug": "meta/muse-wonder",
           "vendor": "Meta",
@@ -1350,7 +1360,7 @@
           "priceOut": 20
         },
         {
-          "rank": 17,
+          "rank": 18,
           "model": "GPT-6 Sol",
           "slug": "openai/gpt-6-sol",
           "vendor": "OpenAI",
@@ -1360,7 +1370,7 @@
           "priceOut": 10
         },
         {
-          "rank": 18,
+          "rank": 19,
           "model": "Claude Opus 5",
           "slug": "anthropic/claude-opus-5",
           "vendor": "Anthropic",
@@ -1370,7 +1380,7 @@
           "priceOut": 25
         },
         {
-          "rank": 19,
+          "rank": 20,
           "model": "Qwen4 Max",
           "slug": "qwen/qwen4-max",
           "vendor": "阿里巴巴",
@@ -1380,7 +1390,7 @@
           "priceOut": 4.2749999999999995
         },
         {
-          "rank": 20,
+          "rank": 21,
           "model": "GLM 5.4",
           "slug": "z-ai/glm-5.4",
           "vendor": "智谱 AI",
@@ -1390,7 +1400,17 @@
           "priceOut": 4.4
         },
         {
-          "rank": 21,
+          "rank": 22,
+          "model": "Step 5",
+          "slug": "stepfun/step-5",
+          "vendor": "阶跃星辰",
+          "score": 40,
+          "context": 1048576,
+          "priceIn": 1,
+          "priceOut": 2.7
+        },
+        {
+          "rank": 23,
           "model": "Amazon Ergo",
           "slug": "amazon/ergo-1.0",
           "vendor": "Amazon Ergo",
@@ -1400,7 +1420,17 @@
           "priceOut": 3
         },
         {
-          "rank": 22,
+          "rank": 24,
+          "model": "Amazon Ergo (TEE)",
+          "slug": "amazon/ergo-1.0:tee",
+          "vendor": "Amazon Ergo (TEE)",
+          "score": 38,
+          "context": 1048576,
+          "priceIn": 0.6375000000000001,
+          "priceOut": 1.9875
+        },
+        {
+          "rank": 25,
           "model": "Claude Haiku 5.5",
           "slug": "anthropic/claude-haiku-5.5",
           "vendor": "Anthropic",
@@ -1410,7 +1440,7 @@
           "priceOut": 0.5
         },
         {
-          "rank": 23,
+          "rank": 26,
           "model": "Muse Spark 1.3",
           "slug": "meta/muse-spark-1.3",
           "vendor": "Meta",
@@ -1420,7 +1450,7 @@
           "priceOut": 4.25
         },
         {
-          "rank": 24,
+          "rank": 27,
           "model": "Muse Ember",
           "slug": "meta/muse-ember",
           "vendor": "Meta",
@@ -1430,17 +1460,17 @@
           "priceOut": 0.5
         },
         {
-          "rank": 25,
+          "rank": 28,
           "model": "Hy4",
           "slug": "tencent/hy4",
           "vendor": "腾讯",
           "score": 35,
           "context": 1048576,
-          "priceIn": 0.834,
-          "priceOut": 2.501
+          "priceIn": 0.417,
+          "priceOut": 1.2505
         },
         {
-          "rank": 26,
+          "rank": 29,
           "model": "Grok 4.7",
           "slug": "x-ai/grok-4.7",
           "vendor": "SpaceXSI",
@@ -1450,7 +1480,7 @@
           "priceOut": 6
         },
         {
-          "rank": 27,
+          "rank": 30,
           "model": "Qwen3.8 Max (0902)",
           "slug": "qwen/qwen3.8-max-0902",
           "vendor": "阿里巴巴",
@@ -1458,36 +1488,6 @@
           "context": 1000000,
           "priceIn": 2,
           "priceOut": 6
-        },
-        {
-          "rank": 28,
-          "model": "DeepSeek V4.1 Flash 1017",
-          "slug": "deepseek/deepseek-v4.1-flash-1017",
-          "vendor": "DeepSeek",
-          "score": 32,
-          "context": 1048576,
-          "priceIn": 0.02,
-          "priceOut": 0.19999999999999998
-        },
-        {
-          "rank": 29,
-          "model": "DeepSeek V4.1 Flash 1017 (TEE)",
-          "slug": "deepseek/deepseek-v4.1-flash-1017:tee",
-          "vendor": "DeepSeek",
-          "score": 32,
-          "context": 1048576,
-          "priceIn": 0.3,
-          "priceOut": 1.2
-        },
-        {
-          "rank": 30,
-          "model": "GLM 5.3",
-          "slug": "z-ai/glm-5.3",
-          "vendor": "智谱 AI",
-          "score": 32,
-          "context": 1048576,
-          "priceIn": 0.0697,
-          "priceOut": 1.4
         }
       ],
       "source": "openrouter",
