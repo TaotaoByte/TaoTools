@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T17:36:02.516Z",
+  "generatedAt": "2026-12-21T09:04:00.612Z",
   "note": "本文件由 scripts/fetch-leaderboards.mjs 自动生成，请勿手工编辑。GitHub Actions 每周自动刷新；本地可运行 npm run update:leaderboards。",
   "sources": [
     {
       "key": "lmarena",
       "label": "LMArena 官方榜",
       "ok": true,
-      "ms": 344,
+      "ms": 456,
       "boards": [
         "lmarena-overall",
         "lmarena-chinese",
@@ -17,7 +17,7 @@
       "key": "openrouter",
       "label": "OpenRouter 智能指数",
       "ok": true,
-      "ms": 85,
+      "ms": 111,
       "boards": [
         "openrouter-intelligence"
       ]
@@ -27,7 +27,7 @@
       "label": "Artificial Analysis",
       "ok": false,
       "error": "未能在载荷中定位含 intelligenceIndex 的 models 数组",
-      "ms": 229,
+      "ms": 243,
       "boards": [
         "aa-intelligence"
       ]
@@ -36,7 +36,7 @@
       "key": "swebench",
       "label": "SWE-bench Verified",
       "ok": true,
-      "ms": 211,
+      "ms": 227,
       "boards": [
         "swebench-verified"
       ]
@@ -46,7 +46,7 @@
       "label": "LiveBench",
       "ok": false,
       "error": "HTTP 404 Not Found",
-      "ms": 296,
+      "ms": 431,
       "boards": [
         "livebench"
       ]
@@ -61,355 +61,355 @@
       "metricHint": "由真人盲测两两对战投票得出，分数越高越强；票数越多越可靠。",
       "url": "https://lmarena.ai/leaderboard",
       "license": "CC BY 4.0",
-      "updatedAt": "2026-11-22",
-      "sampleSize": 427,
+      "updatedAt": "2026-12-18",
+      "sampleSize": 431,
       "ranked": [
         {
           "rank": 1,
-          "model": "Gemini 4 Carbon (High)",
-          "slug": "Gemini 4 Carbon (High)",
-          "vendor": "Google",
-          "score": 1538.9,
-          "votes": 4255,
+          "model": "GPT-6.3 Astra (Max)",
+          "slug": "GPT-6.3 Astra (Max)",
+          "vendor": "OpenAI",
+          "score": 1545.2,
+          "votes": 4143,
           "ci": [
-            1529.3,
-            1548.4
+            1534.2,
+            1556.3
           ]
         },
         {
           "rank": 2,
-          "model": "Gemini 4 Argon (High)",
-          "slug": "Gemini 4 Argon (High)",
+          "model": "Gemini 4 Carbon (High)",
+          "slug": "Gemini 4 Carbon (High)",
           "vendor": "Google",
-          "score": 1527.7,
-          "votes": 28856,
+          "score": 1537.4,
+          "votes": 12069,
           "ci": [
-            1522.7,
-            1532.7
+            1530.8,
+            1543.9
           ]
         },
         {
           "rank": 3,
-          "model": "Gemini 4 Neon (High)",
-          "slug": "Gemini 4 Neon (High)",
+          "model": "Gemini 4 Argon (High)",
+          "slug": "Gemini 4 Argon (High)",
           "vendor": "Google",
-          "score": 1522.9,
-          "votes": 5611,
+          "score": 1530.9,
+          "votes": 44564,
           "ci": [
-            1514.5,
-            1531.3
+            1526.4,
+            1535.4
           ]
         },
         {
           "rank": 4,
-          "model": "Claude Opus 5.5 (High)",
-          "slug": "Claude Opus 5.5 (High)",
-          "vendor": "Anthropic",
-          "score": 1514.1,
-          "votes": 18959,
+          "model": "Gemini 4 Neon (Xhigh)",
+          "slug": "Gemini 4 Neon (xHigh)",
+          "vendor": "Google",
+          "score": 1523.5,
+          "votes": 13829,
           "ci": [
-            1508.5,
-            1519.8
+            1517.2,
+            1529.8
           ]
         },
         {
           "rank": 5,
-          "model": "Claude Fable 5.1 (Max)",
-          "slug": "Claude Fable 5.1 (Max)",
+          "model": "Claude Opus 5.5 (High)",
+          "slug": "Claude Opus 5.5 (High)",
           "vendor": "Anthropic",
-          "score": 1511.8,
-          "votes": 22920,
+          "score": 1510.8,
+          "votes": 24236,
           "ci": [
-            1506.5,
-            1517
+            1505.5,
+            1516
           ]
         },
         {
           "rank": 6,
-          "model": "Claude Opus 5 (Max)",
-          "slug": "Claude Opus 5 (Max)",
+          "model": "Claude Fable 5.1 (Max)",
+          "slug": "Claude Fable 5.1 (Max)",
           "vendor": "Anthropic",
-          "score": 1506.2,
-          "votes": 35495,
+          "score": 1510.7,
+          "votes": 27156,
           "ci": [
-            1501.5,
-            1510.9
+            1505.7,
+            1515.7
           ]
         },
         {
           "rank": 7,
-          "model": "Muse Wonder (Max)",
-          "slug": "Muse Wonder (Max)",
-          "vendor": "Meta",
-          "score": 1503.7,
-          "votes": 17102,
+          "model": "Claude Opus 5 (Max)",
+          "slug": "Claude Opus 5 (Max)",
+          "vendor": "Anthropic",
+          "score": 1506.3,
+          "votes": 35311,
           "ci": [
-            1498,
-            1509.3
+            1501.6,
+            1511
           ]
         },
         {
           "rank": 8,
-          "model": "Claude Opus 5 (High)",
-          "slug": "Claude Opus 5 (High)",
-          "vendor": "Anthropic",
-          "score": 1502.2,
-          "votes": 73350,
+          "model": "Gemini 4 Hydrogen (Xhigh)",
+          "slug": "Gemini 4 Hydrogen (xHigh)",
+          "vendor": "Google",
+          "score": 1506,
+          "votes": 12936,
           "ci": [
-            1498.6,
-            1505.8
+            1499.7,
+            1512.3
           ]
         },
         {
           "rank": 9,
-          "model": "Gemini 4 Hydrogen (High)",
-          "slug": "Gemini 4 Hydrogen (High)",
-          "vendor": "Google",
-          "score": 1502.1,
-          "votes": 4737,
+          "model": "Muse Wonder (Max)",
+          "slug": "Muse Wonder (Max)",
+          "vendor": "Meta",
+          "score": 1504.8,
+          "votes": 24740,
           "ci": [
-            1493.2,
-            1511.1
+            1499.6,
+            1510
           ]
         },
         {
           "rank": 10,
-          "model": "Claude Opus 4.6 (High)",
-          "slug": "Claude Opus 4.6 (High)",
-          "vendor": "Anthropic",
-          "score": 1501.5,
-          "votes": 84109,
+          "model": "Gemini Helium (Xhigh)",
+          "slug": "Gemini Helium (xHigh)",
+          "vendor": "Google",
+          "score": 1502.8,
+          "votes": 5582,
           "ci": [
-            1498.3,
-            1504.8
+            1493.2,
+            1512.3
           ]
         },
         {
           "rank": 11,
-          "model": "Gemini 3.8 Flash (High)",
-          "slug": "Gemini 3.8 Flash (High)",
-          "vendor": "Google",
-          "score": 1500.9,
-          "votes": 76031,
+          "model": "Claude Opus 5 (High)",
+          "slug": "Claude Opus 5 (High)",
+          "vendor": "Anthropic",
+          "score": 1502.1,
+          "votes": 72828,
           "ci": [
-            1496.9,
-            1504.9
+            1498.5,
+            1505.8
           ]
         },
         {
           "rank": 12,
-          "model": "Claude Opus 4.6",
-          "slug": "Claude Opus 4.6",
+          "model": "Claude Opus 4.6 (High)",
+          "slug": "Claude Opus 4.6 (High)",
           "vendor": "Anthropic",
-          "score": 1496.8,
-          "votes": 88895,
+          "score": 1501.6,
+          "votes": 83742,
           "ci": [
-            1493.6,
-            1500
+            1498.4,
+            1504.8
           ]
         },
         {
           "rank": 13,
-          "model": "Muse Spark 1.3 (Max)",
-          "slug": "Muse Spark 1.3 (Max)",
-          "vendor": "Meta",
-          "score": 1492.9,
-          "votes": 31093,
+          "model": "Gemini 3.8 Flash (High)",
+          "slug": "Gemini 3.8 Flash (High)",
+          "vendor": "Google",
+          "score": 1499.1,
+          "votes": 108650,
           "ci": [
-            1488.1,
-            1497.7
+            1495.5,
+            1502.8
           ]
         },
         {
           "rank": 14,
-          "model": "MiMo V2.6 Pro",
-          "slug": "MiMo-V2.6-Pro",
-          "vendor": "小米",
-          "score": 1492.9,
-          "votes": 4047,
+          "model": "Claude Opus 4.6",
+          "slug": "Claude Opus 4.6",
+          "vendor": "Anthropic",
+          "score": 1496.7,
+          "votes": 88547,
           "ci": [
-            1483.4,
-            1502.3
+            1493.5,
+            1499.8
           ]
         },
         {
           "rank": 15,
-          "model": "Claude Fable 5 (High)",
-          "slug": "Claude Fable 5 (High)",
-          "vendor": "Anthropic",
-          "score": 1491.8,
-          "votes": 45277,
+          "model": "Muse Spark 1.3 (Max)",
+          "slug": "Muse Spark 1.3 (Max)",
+          "vendor": "Meta",
+          "score": 1492.4,
+          "votes": 38714,
           "ci": [
-            1487.6,
-            1495.9
+            1487.9,
+            1496.9
           ]
         },
         {
           "rank": 16,
-          "model": "Claude Opus 4.7 (High)",
-          "slug": "Claude Opus 4.7 (High)",
-          "vendor": "Anthropic",
-          "score": 1489.8,
-          "votes": 64030,
+          "model": "MiMo V2.6 Pro",
+          "slug": "MiMo-V2.6-Pro",
+          "vendor": "小米",
+          "score": 1491.7,
+          "votes": 4024,
           "ci": [
-            1486.1,
-            1493.6
+            1482.3,
+            1501.2
           ]
         },
         {
           "rank": 17,
-          "model": "Gemini 3.7 Flash (High)",
-          "slug": "Gemini 3.7 Flash (High)",
-          "vendor": "Google",
-          "score": 1489.1,
-          "votes": 33059,
+          "model": "Claude Fable 5 (High)",
+          "slug": "Claude Fable 5 (High)",
+          "vendor": "Anthropic",
+          "score": 1491.6,
+          "votes": 45001,
           "ci": [
-            1484.5,
-            1493.8
+            1487.4,
+            1495.7
           ]
         },
         {
           "rank": 18,
-          "model": "Qwen3.8 Max",
-          "slug": "Qwen3.8-Max",
-          "vendor": "阿里巴巴",
-          "score": 1484.9,
-          "votes": 41147,
+          "model": "Claude Opus 4.7 (High)",
+          "slug": "Claude Opus 4.7 (High)",
+          "vendor": "Anthropic",
+          "score": 1489.9,
+          "votes": 63760,
           "ci": [
-            1480.5,
-            1489.3
+            1486.2,
+            1493.7
           ]
         },
         {
           "rank": 19,
-          "model": "Muse Spark 1.2 (Xhigh)",
-          "slug": "Muse Spark 1.2 (xHigh)",
-          "vendor": "Meta",
-          "score": 1483.5,
-          "votes": 18973,
+          "model": "Gemini 3.7 Flash (High)",
+          "slug": "Gemini 3.7 Flash (High)",
+          "vendor": "Google",
+          "score": 1489.7,
+          "votes": 32829,
           "ci": [
-            1478.1,
-            1488.9
+            1485,
+            1494.4
           ]
         },
         {
           "rank": 20,
+          "model": "Qwen3.8 Max",
+          "slug": "Qwen3.8-Max",
+          "vendor": "阿里巴巴",
+          "score": 1486.3,
+          "votes": 48751,
+          "ci": [
+            1482.1,
+            1490.5
+          ]
+        },
+        {
+          "rank": 21,
+          "model": "Muse Spark 1.2 (Xhigh)",
+          "slug": "Muse Spark 1.2 (xHigh)",
+          "vendor": "Meta",
+          "score": 1484.5,
+          "votes": 24527,
+          "ci": [
+            1479.5,
+            1489.6
+          ]
+        },
+        {
+          "rank": 22,
           "model": "Claude Opus 4.7",
           "slug": "Claude Opus 4.7",
           "vendor": "Anthropic",
-          "score": 1483.4,
-          "votes": 65114,
+          "score": 1483.3,
+          "votes": 64820,
           "ci": [
             1479.6,
             1487.1
           ]
         },
         {
-          "rank": 21,
+          "rank": 23,
           "model": "Gemini 3.5 Flash (High)",
           "slug": "Gemini 3.5 Flash (High)",
           "vendor": "Google",
-          "score": 1482.8,
-          "votes": 47406,
+          "score": 1483,
+          "votes": 47111,
           "ci": [
-            1478.9,
-            1486.7
+            1479.1,
+            1486.9
           ]
         },
         {
-          "rank": 22,
+          "rank": 24,
+          "model": "Claude Fable 5.2 (Max)",
+          "slug": "Claude Fable 5.2 (Max)",
+          "vendor": "Anthropic",
+          "score": 1480.9,
+          "votes": 10305,
+          "ci": [
+            1473.9,
+            1488
+          ]
+        },
+        {
+          "rank": 25,
           "model": "Gemini 3.1 Pro Preview",
           "slug": "Gemini 3.1 Pro Preview",
           "vendor": "Google",
-          "score": 1480,
-          "votes": 131773,
+          "score": 1480.2,
+          "votes": 131202,
           "ci": [
-            1477.1,
-            1482.9
+            1477.3,
+            1483.1
           ]
         },
         {
-          "rank": 23,
+          "rank": 26,
           "model": "Gemini 3 Pro",
           "slug": "Gemini 3 Pro",
           "vendor": "Google",
-          "score": 1479.7,
-          "votes": 41794,
+          "score": 1479.8,
+          "votes": 41723,
           "ci": [
             1476,
             1483.5
           ]
         },
         {
-          "rank": 24,
-          "model": "Gemini 3.6 Flash (High)",
-          "slug": "Gemini 3.6 Flash (High)",
-          "vendor": "Google",
-          "score": 1479.3,
-          "votes": 35239,
-          "ci": [
-            1474.9,
-            1483.7
-          ]
-        },
-        {
-          "rank": 25,
+          "rank": 27,
           "model": "Muse Spark 1.1",
           "slug": "Muse Spark 1.1",
           "vendor": "Meta",
-          "score": 1479.2,
-          "votes": 45294,
+          "score": 1479.4,
+          "votes": 45060,
           "ci": [
-            1475,
-            1483.3
-          ]
-        },
-        {
-          "rank": 26,
-          "model": "Gemini 3.5 Flash (Medium)",
-          "slug": "Gemini 3.5 Flash (Medium)",
-          "vendor": "Google",
-          "score": 1477.7,
-          "votes": 46115,
-          "ci": [
-            1473.6,
-            1481.9
-          ]
-        },
-        {
-          "rank": 27,
-          "model": "Claude Fable 5.2 (Max)",
-          "slug": "Claude Fable 5.2 (Max)",
-          "vendor": "Anthropic",
-          "score": 1477.2,
-          "votes": 5842,
-          "ci": [
-            1468.8,
-            1485.6
+            1475.3,
+            1483.6
           ]
         },
         {
           "rank": 28,
-          "model": "Kimi K3 (Max)",
-          "slug": "Kimi K3 (Max)",
-          "vendor": "月之暗面",
-          "score": 1474.8,
-          "votes": 45111,
+          "model": "Gemini 3.6 Flash (High)",
+          "slug": "Gemini 3.6 Flash (High)",
+          "vendor": "Google",
+          "score": 1479.3,
+          "votes": 35024,
           "ci": [
-            1470.6,
-            1478.9
+            1474.8,
+            1483.7
           ]
         },
         {
           "rank": 29,
-          "model": "Qwen3.7 Max Preview",
-          "slug": "Qwen3.7-Max-Preview",
-          "vendor": "阿里巴巴",
-          "score": 1474.8,
-          "votes": 3888,
+          "model": "Gemini 3.5 Flash (Medium)",
+          "slug": "Gemini 3.5 Flash (Medium)",
+          "vendor": "Google",
+          "score": 1477.9,
+          "votes": 45876,
           "ci": [
-            1465,
-            1484.5
+            1473.8,
+            1482.1
           ]
         },
         {
@@ -417,11 +417,11 @@
           "model": "GLM-5.3 (Max)",
           "slug": "GLM-5.3 (Max)",
           "vendor": "智谱 AI",
-          "score": 1474.6,
-          "votes": 35486,
+          "score": 1476.1,
+          "votes": 42595,
           "ci": [
-            1470.1,
-            1479.1
+            1471.8,
+            1480.4
           ]
         }
       ],
@@ -436,19 +436,19 @@
       "metricHint": "LMArena 官方中文分榜，只统计中文对话对战结果。",
       "url": "https://lmarena.ai/leaderboard",
       "license": "CC BY 4.0",
-      "updatedAt": "2026-11-22",
-      "sampleSize": 399,
+      "updatedAt": "2026-12-18",
+      "sampleSize": 403,
       "ranked": [
         {
           "rank": 1,
-          "model": "Gemini 4 Hydrogen (High)",
-          "slug": "Gemini 4 Hydrogen (High)",
+          "model": "Gemini 4 Argon (High)",
+          "slug": "Gemini 4 Argon (High)",
           "vendor": "Google",
-          "score": 1630.6,
-          "votes": 345,
+          "score": 1607.7,
+          "votes": 3581,
           "ci": [
-            1598.1,
-            1663.1
+            1596.3,
+            1619.1
           ]
         },
         {
@@ -456,59 +456,59 @@
           "model": "Gemini 4 Carbon (High)",
           "slug": "Gemini 4 Carbon (High)",
           "vendor": "Google",
-          "score": 1616.3,
-          "votes": 424,
+          "score": 1606.9,
+          "votes": 1011,
           "ci": [
-            1586.7,
-            1645.8
+            1587.5,
+            1626.3
           ]
         },
         {
           "rank": 3,
-          "model": "Gemini 4 Argon (High)",
-          "slug": "Gemini 4 Argon (High)",
+          "model": "Gemini 4 Hydrogen (Xhigh)",
+          "slug": "Gemini 4 Hydrogen (xHigh)",
           "vendor": "Google",
-          "score": 1609.3,
-          "votes": 2380,
+          "score": 1605.1,
+          "votes": 909,
           "ci": [
-            1595.9,
-            1622.7
+            1584.8,
+            1625.3
           ]
         },
         {
           "rank": 4,
-          "model": "Gemini 4 Neon (High)",
-          "slug": "Gemini 4 Neon (High)",
+          "model": "Gemini 4 Neon (Xhigh)",
+          "slug": "Gemini 4 Neon (xHigh)",
           "vendor": "Google",
-          "score": 1591,
-          "votes": 438,
+          "score": 1596,
+          "votes": 1060,
           "ci": [
-            1561.2,
-            1620.7
+            1577.1,
+            1615
           ]
         },
         {
           "rank": 5,
-          "model": "Claude Fable 5.1 (Max)",
-          "slug": "Claude Fable 5.1 (Max)",
-          "vendor": "Anthropic",
-          "score": 1585.7,
-          "votes": 1804,
+          "model": "GPT-6.3 Astra (Max)",
+          "slug": "GPT-6.3 Astra (Max)",
+          "vendor": "OpenAI",
+          "score": 1592.4,
+          "votes": 312,
           "ci": [
-            1570.7,
-            1600.7
+            1558.2,
+            1626.6
           ]
         },
         {
           "rank": 6,
-          "model": "Claude Opus 5.5 (High)",
-          "slug": "Claude Opus 5.5 (High)",
+          "model": "Claude Fable 5.1 (Max)",
+          "slug": "Claude Fable 5.1 (Max)",
           "vendor": "Anthropic",
-          "score": 1574.9,
-          "votes": 1643,
+          "score": 1585.5,
+          "votes": 2082,
           "ci": [
-            1559.1,
-            1590.7
+            1571.4,
+            1599.6
           ]
         },
         {
@@ -516,287 +516,287 @@
           "model": "Claude Opus 5 (Max)",
           "slug": "Claude Opus 5 (Max)",
           "vendor": "Anthropic",
-          "score": 1574.7,
-          "votes": 2776,
+          "score": 1573.9,
+          "votes": 2743,
           "ci": [
-            1562.5,
-            1586.9
+            1561.7,
+            1586.1
           ]
         },
         {
           "rank": 8,
-          "model": "Claude Opus 5 (High)",
-          "slug": "Claude Opus 5 (High)",
+          "model": "Claude Opus 5.5 (High)",
+          "slug": "Claude Opus 5.5 (High)",
           "vendor": "Anthropic",
-          "score": 1569.9,
-          "votes": 5818,
+          "score": 1573.7,
+          "votes": 2062,
           "ci": [
-            1560.9,
-            1578.8
+            1559.4,
+            1588.1
           ]
         },
         {
           "rank": 9,
-          "model": "Gemini 3.8 Flash (High)",
-          "slug": "Gemini 3.8 Flash (High)",
+          "model": "Gemini Helium (Xhigh)",
+          "slug": "Gemini Helium (xHigh)",
           "vendor": "Google",
-          "score": 1562.5,
-          "votes": 6301,
+          "score": 1570.7,
+          "votes": 429,
           "ci": [
-            1553.6,
-            1571.5
+            1543.1,
+            1598.3
           ]
         },
         {
           "rank": 10,
-          "model": "Gemini 3.7 Flash (High)",
-          "slug": "Gemini 3.7 Flash (High)",
-          "vendor": "Google",
-          "score": 1554.5,
-          "votes": 2595,
+          "model": "Claude Opus 5 (High)",
+          "slug": "Claude Opus 5 (High)",
+          "vendor": "Anthropic",
+          "score": 1570.3,
+          "votes": 5755,
           "ci": [
-            1542,
-            1567
+            1561.3,
+            1579.2
           ]
         },
         {
           "rank": 11,
-          "model": "Claude Opus 4.6 (High)",
-          "slug": "Claude Opus 4.6 (High)",
-          "vendor": "Anthropic",
-          "score": 1550.2,
-          "votes": 5875,
+          "model": "Gemini 3.8 Flash (High)",
+          "slug": "Gemini 3.8 Flash (High)",
+          "vendor": "Google",
+          "score": 1562.4,
+          "votes": 8630,
           "ci": [
-            1541.6,
-            1558.7
+            1554.2,
+            1570.6
           ]
         },
         {
           "rank": 12,
-          "model": "Claude Opus 4.6",
-          "slug": "Claude Opus 4.6",
-          "vendor": "Anthropic",
-          "score": 1546.3,
-          "votes": 6118,
+          "model": "Gemini 3.7 Flash (High)",
+          "slug": "Gemini 3.7 Flash (High)",
+          "vendor": "Google",
+          "score": 1555.2,
+          "votes": 2562,
           "ci": [
-            1537.9,
-            1554.7
+            1542.6,
+            1567.7
           ]
         },
         {
           "rank": 13,
-          "model": "Claude Fable 5 (High)",
-          "slug": "Claude Fable 5 (High)",
+          "model": "Claude Opus 4.6 (High)",
+          "slug": "Claude Opus 4.6 (High)",
           "vendor": "Anthropic",
-          "score": 1544.6,
-          "votes": 3322,
+          "score": 1549.7,
+          "votes": 5815,
           "ci": [
-            1533.7,
-            1555.5
+            1541.1,
+            1558.3
           ]
         },
         {
           "rank": 14,
-          "model": "Qwen3.8 Max",
-          "slug": "Qwen3.8-Max",
-          "vendor": "阿里巴巴",
-          "score": 1543.9,
-          "votes": 3112,
+          "model": "Claude Opus 4.6",
+          "slug": "Claude Opus 4.6",
+          "vendor": "Anthropic",
+          "score": 1544.9,
+          "votes": 6055,
           "ci": [
-            1532.5,
-            1555.3
+            1536.5,
+            1553.3
           ]
         },
         {
           "rank": 15,
-          "model": "Muse Wonder (Max)",
-          "slug": "Muse Wonder (Max)",
-          "vendor": "Meta",
-          "score": 1537.2,
-          "votes": 1412,
+          "model": "MiniMax M4",
+          "slug": "MiniMax-M4",
+          "vendor": "MiniMax",
+          "score": 1544.8,
+          "votes": 205,
           "ci": [
-            1520.8,
-            1553.6
+            1503,
+            1586.7
           ]
         },
         {
           "rank": 16,
-          "model": "Qwen3.5 Max Preview",
-          "slug": "Qwen3.5-Max-Preview",
-          "vendor": "阿里巴巴",
-          "score": 1534.4,
-          "votes": 1568,
+          "model": "Claude Fable 5 (High)",
+          "slug": "Claude Fable 5 (High)",
+          "vendor": "Anthropic",
+          "score": 1544.5,
+          "votes": 3282,
           "ci": [
-            1519,
-            1549.8
+            1533.5,
+            1555.5
           ]
         },
         {
           "rank": 17,
-          "model": "GLM-5.3 (Max)",
-          "slug": "GLM-5.3 (Max)",
-          "vendor": "智谱 AI",
-          "score": 1534.4,
-          "votes": 2712,
+          "model": "Qwen3.8 Max",
+          "slug": "Qwen3.8-Max",
+          "vendor": "阿里巴巴",
+          "score": 1543.7,
+          "votes": 3637,
           "ci": [
-            1522.2,
-            1546.5
+            1533,
+            1554.4
           ]
         },
         {
           "rank": 18,
-          "model": "Gemini 3.6 Flash (High)",
-          "slug": "Gemini 3.6 Flash (High)",
-          "vendor": "Google",
-          "score": 1533.8,
-          "votes": 2569,
+          "model": "Muse Wonder (Max)",
+          "slug": "Muse Wonder (Max)",
+          "vendor": "Meta",
+          "score": 1540.1,
+          "votes": 1958,
           "ci": [
-            1521.8,
-            1545.9
+            1525.9,
+            1554.4
           ]
         },
         {
           "rank": 19,
-          "model": "GPT 5.5",
-          "slug": "GPT-5.5",
-          "vendor": "OpenAI",
-          "score": 1533.8,
-          "votes": 4333,
+          "model": "GLM-5.3 (Max)",
+          "slug": "GLM-5.3 (Max)",
+          "vendor": "智谱 AI",
+          "score": 1536.7,
+          "votes": 3248,
           "ci": [
-            1524,
-            1543.6
+            1525.4,
+            1548
           ]
         },
         {
           "rank": 20,
-          "model": "Claude Opus 4.7 (High)",
-          "slug": "Claude Opus 4.7 (High)",
-          "vendor": "Anthropic",
-          "score": 1532.6,
-          "votes": 4080,
+          "model": "Qwen3.5 Max Preview",
+          "slug": "Qwen3.5-Max-Preview",
+          "vendor": "阿里巴巴",
+          "score": 1534.8,
+          "votes": 1561,
           "ci": [
-            1522.7,
-            1542.5
+            1519.3,
+            1550.2
           ]
         },
         {
           "rank": 21,
-          "model": "Claude Sonnet 5.5 (Xhigh)",
-          "slug": "Claude Sonnet 5.5 (xHigh)",
-          "vendor": "Anthropic",
-          "score": 1531,
-          "votes": 1467,
+          "model": "Gemini 3.6 Flash (High)",
+          "slug": "Gemini 3.6 Flash (High)",
+          "vendor": "Google",
+          "score": 1533.6,
+          "votes": 2538,
           "ci": [
-            1514.6,
-            1547.3
+            1521.5,
+            1545.8
           ]
         },
         {
           "rank": 22,
-          "model": "MiMo V2.6 Pro",
-          "slug": "MiMo-V2.6-Pro",
-          "vendor": "小米",
-          "score": 1530.9,
-          "votes": 294,
+          "model": "GPT 5.5",
+          "slug": "GPT-5.5",
+          "vendor": "OpenAI",
+          "score": 1532.6,
+          "votes": 4288,
           "ci": [
-            1497.5,
-            1564.2
+            1522.8,
+            1542.4
           ]
         },
         {
           "rank": 23,
-          "model": "Claude Fable 5.2 (Max)",
-          "slug": "Claude Fable 5.2 (Max)",
+          "model": "Claude Opus 4.7 (High)",
+          "slug": "Claude Opus 4.7 (High)",
           "vendor": "Anthropic",
-          "score": 1530.3,
-          "votes": 475,
+          "score": 1531.5,
+          "votes": 4034,
           "ci": [
-            1502.8,
-            1557.7
+            1521.5,
+            1541.4
           ]
         },
         {
           "rank": 24,
-          "model": "Claude Opus 4.7",
-          "slug": "Claude Opus 4.7",
-          "vendor": "Anthropic",
-          "score": 1530.3,
-          "votes": 4046,
+          "model": "GLM 5.3 Flash",
+          "slug": "GLM-5.3-Flash",
+          "vendor": "智谱 AI",
+          "score": 1530.5,
+          "votes": 5358,
           "ci": [
-            1520.2,
-            1540.3
+            1521.2,
+            1539.7
           ]
         },
         {
           "rank": 25,
-          "model": "Gemini 3.1 Pro Preview",
-          "slug": "Gemini 3.1 Pro Preview",
-          "vendor": "Google",
-          "score": 1528.5,
-          "votes": 9084,
+          "model": "Claude Opus 4.7",
+          "slug": "Claude Opus 4.7",
+          "vendor": "Anthropic",
+          "score": 1529.7,
+          "votes": 4022,
           "ci": [
-            1521.4,
-            1535.6
+            1519.6,
+            1539.7
           ]
         },
         {
           "rank": 26,
-          "model": "Kimi K3 (Max)",
-          "slug": "Kimi K3 (Max)",
-          "vendor": "月之暗面",
-          "score": 1527.9,
-          "votes": 3307,
+          "model": "Claude Sonnet 5.5 (Xhigh)",
+          "slug": "Claude Sonnet 5.5 (xHigh)",
+          "vendor": "Anthropic",
+          "score": 1529.3,
+          "votes": 1873,
           "ci": [
-            1517,
-            1538.8
+            1514.7,
+            1543.9
           ]
         },
         {
           "rank": 27,
-          "model": "GLM 5.3 Flash",
-          "slug": "GLM-5.3-Flash",
-          "vendor": "智谱 AI",
-          "score": 1527.9,
-          "votes": 4405,
+          "model": "Gemini 3.1 Pro Preview",
+          "slug": "Gemini 3.1 Pro Preview",
+          "vendor": "Google",
+          "score": 1529,
+          "votes": 8998,
           "ci": [
-            1518,
-            1537.9
+            1521.8,
+            1536.1
           ]
         },
         {
           "rank": 28,
-          "model": "Muse Spark 1.3 (Max)",
-          "slug": "Muse Spark 1.3 (Max)",
-          "vendor": "Meta",
-          "score": 1527.2,
-          "votes": 2398,
+          "model": "Kimi K3 (Max)",
+          "slug": "Kimi K3 (Max)",
+          "vendor": "月之暗面",
+          "score": 1528.3,
+          "votes": 3716,
           "ci": [
-            1514.5,
-            1539.9
+            1517.9,
+            1538.7
           ]
         },
         {
           "rank": 29,
-          "model": "Gemini 3.5 Flash (Medium)",
-          "slug": "Gemini 3.5 Flash (Medium)",
-          "vendor": "Google",
-          "score": 1526.8,
-          "votes": 3305,
+          "model": "Claude Fable 5.2 (Max)",
+          "slug": "Claude Fable 5.2 (Max)",
+          "vendor": "Anthropic",
+          "score": 1526.9,
+          "votes": 792,
           "ci": [
-            1516,
-            1537.7
+            1505.5,
+            1548.3
           ]
         },
         {
           "rank": 30,
-          "model": "Gemini 3.5 Flash (High)",
-          "slug": "Gemini 3.5 Flash (High)",
+          "model": "Gemini 3.5 Flash (Medium)",
+          "slug": "Gemini 3.5 Flash (Medium)",
           "vendor": "Google",
-          "score": 1525.7,
-          "votes": 3476,
+          "score": 1526.7,
+          "votes": 3264,
           "ci": [
-            1515,
-            1536.3
+            1515.8,
+            1537.5
           ]
         }
       ],
@@ -811,43 +811,43 @@
       "metricHint": "只统计编程类问题的对战结果。",
       "url": "https://lmarena.ai/leaderboard",
       "license": "CC BY 4.0",
-      "updatedAt": "2026-11-22",
-      "sampleSize": 422,
+      "updatedAt": "2026-12-18",
+      "sampleSize": 425,
       "ranked": [
         {
           "rank": 1,
-          "model": "Gemini 4 Carbon (High)",
-          "slug": "Gemini 4 Carbon (High)",
-          "vendor": "Google",
-          "score": 1563.4,
-          "votes": 1059,
+          "model": "GPT-6.3 Astra (Max)",
+          "slug": "GPT-6.3 Astra (Max)",
+          "vendor": "OpenAI",
+          "score": 1561.7,
+          "votes": 574,
           "ci": [
-            1544.7,
-            1582.2
+            1536.4,
+            1586.9
           ]
         },
         {
           "rank": 2,
-          "model": "Gemini 4 Neon (High)",
-          "slug": "Gemini 4 Neon (High)",
+          "model": "Gemini 4 Neon (Xhigh)",
+          "slug": "Gemini 4 Neon (xHigh)",
           "vendor": "Google",
-          "score": 1555,
-          "votes": 1320,
+          "score": 1548.3,
+          "votes": 2865,
           "ci": [
-            1538,
-            1571.9
+            1536.4,
+            1560.2
           ]
         },
         {
           "rank": 3,
-          "model": "Claude Opus 5.5 (High)",
-          "slug": "Claude Opus 5.5 (High)",
-          "vendor": "Anthropic",
-          "score": 1542.8,
-          "votes": 4152,
+          "model": "Gemini 4 Carbon (High)",
+          "slug": "Gemini 4 Carbon (High)",
+          "vendor": "Google",
+          "score": 1547.5,
+          "votes": 2408,
           "ci": [
-            1532.6,
-            1553
+            1534.8,
+            1560.2
           ]
         },
         {
@@ -855,287 +855,287 @@
           "model": "Gemini 4 Argon (High)",
           "slug": "Gemini 4 Argon (High)",
           "vendor": "Google",
-          "score": 1540.2,
-          "votes": 6727,
+          "score": 1544.2,
+          "votes": 9454,
           "ci": [
-            1531.9,
-            1548.5
+            1536.6,
+            1551.8
           ]
         },
         {
           "rank": 5,
-          "model": "MiMo V2.6 Pro",
-          "slug": "MiMo-V2.6-Pro",
-          "vendor": "小米",
-          "score": 1534.6,
-          "votes": 1087,
+          "model": "Gemini Helium (Xhigh)",
+          "slug": "Gemini Helium (xHigh)",
+          "vendor": "Google",
+          "score": 1541.2,
+          "votes": 825,
           "ci": [
-            1516.6,
-            1552.5
+            1519.9,
+            1562.4
           ]
         },
         {
           "rank": 6,
-          "model": "Claude Opus 4.6",
-          "slug": "Claude Opus 4.6",
+          "model": "Claude Opus 5.5 (High)",
+          "slug": "Claude Opus 5.5 (High)",
           "vendor": "Anthropic",
-          "score": 1534,
-          "votes": 24458,
+          "score": 1538.6,
+          "votes": 5065,
           "ci": [
-            1528.9,
-            1539
+            1529.1,
+            1548
           ]
         },
         {
           "rank": 7,
-          "model": "Claude Opus 5 (Max)",
-          "slug": "Claude Opus 5 (Max)",
+          "model": "Claude Opus 4.6",
+          "slug": "Claude Opus 4.6",
           "vendor": "Anthropic",
-          "score": 1532,
-          "votes": 8804,
+          "score": 1533.9,
+          "votes": 24351,
           "ci": [
-            1524.7,
-            1539.2
+            1528.9,
+            1538.9
           ]
         },
         {
           "rank": 8,
-          "model": "Claude Opus 4.6 (High)",
-          "slug": "Claude Opus 4.6 (High)",
-          "vendor": "Anthropic",
-          "score": 1531,
-          "votes": 21651,
+          "model": "MiMo V2.6 Pro",
+          "slug": "MiMo-V2.6-Pro",
+          "vendor": "小米",
+          "score": 1532.8,
+          "votes": 1072,
           "ci": [
-            1525.8,
-            1536.2
+            1514.8,
+            1550.8
           ]
         },
         {
           "rank": 9,
-          "model": "Claude Opus 5 (High)",
-          "slug": "Claude Opus 5 (High)",
+          "model": "Claude Opus 5 (Max)",
+          "slug": "Claude Opus 5 (Max)",
           "vendor": "Anthropic",
-          "score": 1530.7,
-          "votes": 18683,
+          "score": 1531.3,
+          "votes": 8723,
           "ci": [
-            1524.9,
-            1536.6
+            1524,
+            1538.6
           ]
         },
         {
           "rank": 10,
-          "model": "Claude Fable 5.1 (Max)",
-          "slug": "Claude Fable 5.1 (Max)",
+          "model": "Claude Opus 4.6 (High)",
+          "slug": "Claude Opus 4.6 (High)",
           "vendor": "Anthropic",
-          "score": 1528.1,
-          "votes": 4418,
+          "score": 1531.1,
+          "votes": 21555,
           "ci": [
-            1518.6,
-            1537.7
+            1525.8,
+            1536.3
           ]
         },
         {
           "rank": 11,
-          "model": "Muse Wonder (Max)",
-          "slug": "Muse Wonder (Max)",
-          "vendor": "Meta",
-          "score": 1522.5,
-          "votes": 4087,
+          "model": "Claude Opus 5 (High)",
+          "slug": "Claude Opus 5 (High)",
+          "vendor": "Anthropic",
+          "score": 1530.8,
+          "votes": 18510,
           "ci": [
-            1512.4,
-            1532.5
+            1524.9,
+            1536.7
           ]
         },
         {
           "rank": 12,
-          "model": "Claude Opus 4.7 (High)",
-          "slug": "Claude Opus 4.7 (High)",
+          "model": "Claude Fable 5.1 (Max)",
+          "slug": "Claude Fable 5.1 (Max)",
           "vendor": "Anthropic",
-          "score": 1519,
-          "votes": 18273,
+          "score": 1527.6,
+          "votes": 5041,
           "ci": [
-            1513.2,
-            1524.8
+            1518.5,
+            1536.7
           ]
         },
         {
           "rank": 13,
-          "model": "Claude Fable 5 (High)",
-          "slug": "Claude Fable 5 (High)",
-          "vendor": "Anthropic",
-          "score": 1518.6,
-          "votes": 11602,
+          "model": "Muse Wonder (Max)",
+          "slug": "Muse Wonder (Max)",
+          "vendor": "Meta",
+          "score": 1524.4,
+          "votes": 5512,
           "ci": [
-            1512.3,
-            1525
+            1515.4,
+            1533.5
           ]
         },
         {
           "rank": 14,
-          "model": "Claude Opus 4.7",
-          "slug": "Claude Opus 4.7",
+          "model": "Claude Opus 4.7 (High)",
+          "slug": "Claude Opus 4.7 (High)",
           "vendor": "Anthropic",
-          "score": 1515.1,
-          "votes": 18499,
+          "score": 1519.1,
+          "votes": 18208,
           "ci": [
-            1509.3,
-            1520.9
+            1513.3,
+            1524.9
           ]
         },
         {
           "rank": 15,
-          "model": "Gemini 4 Hydrogen (High)",
-          "slug": "Gemini 4 Hydrogen (High)",
-          "vendor": "Google",
-          "score": 1512.4,
-          "votes": 1075,
+          "model": "Claude Fable 5 (High)",
+          "slug": "Claude Fable 5 (High)",
+          "vendor": "Anthropic",
+          "score": 1518.3,
+          "votes": 11537,
           "ci": [
-            1494.3,
-            1530.5
+            1511.9,
+            1524.7
           ]
         },
         {
           "rank": 16,
-          "model": "Muse Spark 1.3 (Max)",
-          "slug": "Muse Spark 1.3 (Max)",
-          "vendor": "Meta",
-          "score": 1509.6,
-          "votes": 7796,
+          "model": "Claude Opus 4.7",
+          "slug": "Claude Opus 4.7",
+          "vendor": "Anthropic",
+          "score": 1515.3,
+          "votes": 18431,
           "ci": [
-            1502,
-            1517.2
+            1509.6,
+            1521.1
           ]
         },
         {
           "rank": 17,
-          "model": "Gemini 3.8 Flash (High)",
-          "slug": "Gemini 3.8 Flash (High)",
+          "model": "Gemini 4 Hydrogen (Xhigh)",
+          "slug": "Gemini 4 Hydrogen (xHigh)",
           "vendor": "Google",
-          "score": 1509.4,
-          "votes": 19012,
+          "score": 1511.3,
+          "votes": 2602,
           "ci": [
-            1503.5,
-            1515.2
+            1499.1,
+            1523.5
           ]
         },
         {
           "rank": 18,
-          "model": "GLM 5.3 Flash",
-          "slug": "GLM-5.3-Flash",
-          "vendor": "智谱 AI",
-          "score": 1509.4,
-          "votes": 14221,
+          "model": "Muse Spark 1.3 (Max)",
+          "slug": "Muse Spark 1.3 (Max)",
+          "vendor": "Meta",
+          "score": 1510.2,
+          "votes": 9179,
           "ci": [
-            1503.1,
-            1515.6
+            1502.9,
+            1517.4
           ]
         },
         {
           "rank": 19,
-          "model": "Kimi K3 (Max)",
-          "slug": "Kimi K3 (Max)",
-          "vendor": "月之暗面",
-          "score": 1505.6,
-          "votes": 11065,
+          "model": "Muse Ember 1.0 (Max)",
+          "slug": "Muse Ember 1.0 (Max)",
+          "vendor": "Meta",
+          "score": 1510.2,
+          "votes": 2762,
           "ci": [
-            1499.1,
-            1512.1
+            1497.9,
+            1522.4
           ]
         },
         {
           "rank": 20,
-          "model": "Muse Spark 1.2 (Xhigh)",
-          "slug": "Muse Spark 1.2 (xHigh)",
-          "vendor": "Meta",
-          "score": 1504.4,
-          "votes": 4703,
+          "model": "Gemini 3.8 Flash (High)",
+          "slug": "Gemini 3.8 Flash (High)",
+          "vendor": "Google",
+          "score": 1509.8,
+          "votes": 24816,
           "ci": [
-            1494.9,
-            1513.9
+            1504.3,
+            1515.2
           ]
         },
         {
           "rank": 21,
-          "model": "Claude Sonnet 4.6",
-          "slug": "Claude Sonnet 4.6",
-          "vendor": "Anthropic",
-          "score": 1503.6,
-          "votes": 19370,
+          "model": "GLM 5.3 Flash",
+          "slug": "GLM-5.3-Flash",
+          "vendor": "智谱 AI",
+          "score": 1508.3,
+          "votes": 16659,
           "ci": [
-            1498.1,
-            1509.1
+            1502.3,
+            1514.3
           ]
         },
         {
           "rank": 22,
-          "model": "Claude Opus 4.5 (High, 32K, 20251101)",
-          "slug": "Claude Opus 4.5 (High, 32K, 20251101)",
-          "vendor": "Anthropic",
-          "score": 1503.2,
-          "votes": 7750,
+          "model": "Muse Spark 1.2 (Xhigh)",
+          "slug": "Muse Spark 1.2 (xHigh)",
+          "vendor": "Meta",
+          "score": 1506.4,
+          "votes": 5699,
           "ci": [
-            1496.1,
-            1510.4
+            1497.5,
+            1515.3
           ]
         },
         {
           "rank": 23,
-          "model": "DeepSeek-V4.1-Flash-20260910 (Max)",
-          "slug": "DeepSeek-V4.1-Flash-20260910 (Max)",
-          "vendor": "DeepSeek",
-          "score": 1503.2,
-          "votes": 3693,
+          "model": "Kimi K3 (Max)",
+          "slug": "Kimi K3 (Max)",
+          "vendor": "月之暗面",
+          "score": 1505.7,
+          "votes": 12173,
           "ci": [
-            1493.1,
-            1513.3
+            1499.4,
+            1512
           ]
         },
         {
           "rank": 24,
-          "model": "Qwen3.8 Max",
-          "slug": "Qwen3.8-Max",
-          "vendor": "阿里巴巴",
-          "score": 1502.7,
-          "votes": 10866,
+          "model": "Claude Sonnet 4.6",
+          "slug": "Claude Sonnet 4.6",
+          "vendor": "Anthropic",
+          "score": 1503.8,
+          "votes": 19284,
           "ci": [
-            1496.1,
-            1509.3
+            1498.3,
+            1509.4
           ]
         },
         {
           "rank": 25,
-          "model": "Gemini 3.7 Flash (High)",
-          "slug": "Gemini 3.7 Flash (High)",
-          "vendor": "Google",
-          "score": 1500.8,
-          "votes": 8882,
+          "model": "Qwen3.8 Max",
+          "slug": "Qwen3.8-Max",
+          "vendor": "阿里巴巴",
+          "score": 1503.3,
+          "votes": 12270,
           "ci": [
-            1493.5,
-            1508.1
+            1496.9,
+            1509.7
           ]
         },
         {
           "rank": 26,
-          "model": "MiMo V2.5 Pro",
-          "slug": "MiMo-V2.5-Pro",
-          "vendor": "小米",
-          "score": 1500.5,
-          "votes": 20520,
+          "model": "Claude Opus 4.5 (High, 32K, 20251101)",
+          "slug": "Claude Opus 4.5 (High, 32K, 20251101)",
+          "vendor": "Anthropic",
+          "score": 1503.3,
+          "votes": 7741,
           "ci": [
-            1495.1,
-            1505.9
+            1496.1,
+            1510.5
           ]
         },
         {
           "rank": 27,
-          "model": "GLM-5.3 (Max)",
-          "slug": "GLM-5.3 (Max)",
-          "vendor": "智谱 AI",
-          "score": 1499.7,
-          "votes": 8144,
+          "model": "Gemini 3.7 Flash (High)",
+          "slug": "Gemini 3.7 Flash (High)",
+          "vendor": "Google",
+          "score": 1501.2,
+          "votes": 8796,
           "ci": [
-            1492.3,
-            1507.1
+            1493.9,
+            1508.4
           ]
         },
         {
@@ -1143,35 +1143,35 @@
           "model": "Claude Sonnet 5.5 (Xhigh)",
           "slug": "Claude Sonnet 5.5 (xHigh)",
           "vendor": "Anthropic",
-          "score": 1499.6,
-          "votes": 3993,
+          "score": 1500.2,
+          "votes": 4912,
           "ci": [
-            1489.4,
-            1509.8
+            1490.8,
+            1509.6
           ]
         },
         {
           "rank": 29,
-          "model": "Claude Opus 4.5 (20251101)",
-          "slug": "Claude Opus 4.5 (20251101)",
-          "vendor": "Anthropic",
-          "score": 1498.6,
-          "votes": 17794,
+          "model": "GLM-5.3 (Max)",
+          "slug": "GLM-5.3 (Max)",
+          "vendor": "智谱 AI",
+          "score": 1500,
+          "votes": 9297,
           "ci": [
-            1493.3,
-            1503.9
+            1492.9,
+            1507
           ]
         },
         {
           "rank": 30,
-          "model": "Muse Spark 1.1",
-          "slug": "Muse Spark 1.1",
-          "vendor": "Meta",
-          "score": 1498.2,
-          "votes": 12447,
+          "model": "MiMo V2.5 Pro",
+          "slug": "MiMo-V2.5-Pro",
+          "vendor": "小米",
+          "score": 1499.9,
+          "votes": 20424,
           "ci": [
-            1491.9,
-            1504.5
+            1494.5,
+            1505.3
           ]
         }
       ],
@@ -1194,7 +1194,7 @@
           "model": "Claude Fable 5.2",
           "slug": "anthropic/claude-fable-5.2",
           "vendor": "Anthropic",
-          "score": 65,
+          "score": 62,
           "context": 1000000,
           "priceIn": 8,
           "priceOut": 40
@@ -1204,7 +1204,7 @@
           "model": "GPT-6.3 Astra",
           "slug": "openai/gpt-6.3-astra",
           "vendor": "OpenAI",
-          "score": 64,
+          "score": 61,
           "context": 1050000,
           "priceIn": 8,
           "priceOut": 40
@@ -1214,27 +1214,27 @@
           "model": "Gemini 4 Neon",
           "slug": "google/gemini-4-neon",
           "vendor": "Google",
-          "score": 62,
+          "score": 59,
           "context": 1048576,
           "priceIn": 3,
           "priceOut": 15
         },
         {
           "rank": 4,
-          "model": "GPT-6.2 Astra",
-          "slug": "openai/gpt-6.2-astra",
-          "vendor": "OpenAI",
-          "score": 62,
-          "context": 1050000,
-          "priceIn": 8,
-          "priceOut": 40
+          "model": "Gemini Helium",
+          "slug": "google/gemini-helium",
+          "vendor": "Google",
+          "score": 55,
+          "context": 1048576,
+          "priceIn": 1.5,
+          "priceOut": 7.5
         },
         {
           "rank": 5,
           "model": "Gemini 4 Carbon",
           "slug": "google/gemini-4-carbon",
           "vendor": "Google",
-          "score": 60,
+          "score": 55,
           "context": 1048576,
           "priceIn": 4,
           "priceOut": 20
@@ -1244,7 +1244,7 @@
           "model": "Claude Opus 5.5",
           "slug": "anthropic/claude-opus-5.5",
           "vendor": "Anthropic",
-          "score": 59,
+          "score": 55,
           "context": 1000000,
           "priceIn": 4,
           "priceOut": 20
@@ -1254,240 +1254,240 @@
           "model": "GPT-6.2 Sol",
           "slug": "openai/gpt-6.2-sol",
           "vendor": "OpenAI",
-          "score": 57,
+          "score": 54,
           "context": 1050000,
           "priceIn": 2,
           "priceOut": 10
         },
         {
           "rank": 8,
-          "model": "GPT-6 Astra",
-          "slug": "openai/gpt-6-astra",
-          "vendor": "OpenAI",
-          "score": 57,
-          "context": 1050000,
-          "priceIn": 10,
-          "priceOut": 50
-        },
-        {
-          "rank": 9,
-          "model": "GPT-6.1 Sol",
-          "slug": "openai/gpt-6.1-sol",
-          "vendor": "OpenAI",
-          "score": 55,
-          "context": 1050000,
-          "priceIn": 2,
-          "priceOut": 10
-        },
-        {
-          "rank": 10,
           "model": "Claude Sonnet 5.5",
           "slug": "anthropic/claude-sonnet-5.5",
           "vendor": "Anthropic",
-          "score": 55,
+          "score": 52,
           "context": 1000000,
           "priceIn": 2,
           "priceOut": 10
         },
         {
-          "rank": 11,
+          "rank": 9,
           "model": "Gemini 4 Hydrogen",
           "slug": "google/gemini-4-hydrogen",
           "vendor": "Google",
-          "score": 54,
+          "score": 50,
           "context": 1048576,
           "priceIn": 1.5,
           "priceOut": 7.5
         },
         {
-          "rank": 12,
+          "rank": 10,
           "model": "GPT-6.1 Terra",
           "slug": "openai/gpt-6.1-terra",
           "vendor": "OpenAI",
-          "score": 51,
+          "score": 47,
           "context": 1050000,
           "priceIn": 1,
           "priceOut": 5
         },
         {
+          "rank": 11,
+          "model": "MiniMax M4",
+          "slug": "minimax/minimax-m4",
+          "vendor": "MiniMax",
+          "score": 43,
+          "context": 1048576,
+          "priceIn": 0.7999999999999999,
+          "priceOut": 3.1
+        },
+        {
+          "rank": 12,
+          "model": "Kimi K3.1 Pro",
+          "slug": "moonshotai/kimi-k3.1-pro",
+          "vendor": "月之暗面",
+          "score": 43,
+          "context": 1048576,
+          "priceIn": 0.2298,
+          "priceOut": 8.991000000000001
+        },
+        {
           "rank": 13,
-          "model": "Gemini 4 Argon",
-          "slug": "google/gemini-4-argon",
-          "vendor": "Google",
-          "score": 51,
+          "model": "Muse Wonder",
+          "slug": "meta/muse-wonder",
+          "vendor": "Meta",
+          "score": 40,
           "context": 1048576,
           "priceIn": 4,
           "priceOut": 20
         },
         {
           "rank": 14,
-          "model": "Claude Fable 5.1",
-          "slug": "anthropic/claude-fable-5.1",
-          "vendor": "Anthropic",
-          "score": 50,
-          "context": 1000000,
-          "priceIn": 10,
-          "priceOut": 50
-        },
-        {
-          "rank": 15,
-          "model": "MiniMax M4",
-          "slug": "minimax/minimax-m4",
-          "vendor": "MiniMax",
-          "score": 47,
-          "context": 1000000,
-          "priceIn": 0.7999999999999999,
-          "priceOut": 3.1
-        },
-        {
-          "rank": 16,
-          "model": "Kimi K3.1 Pro",
-          "slug": "moonshotai/kimi-k3.1-pro",
-          "vendor": "月之暗面",
-          "score": 47,
-          "context": 1048576,
-          "priceIn": 0.21,
-          "priceOut": 8.1
-        },
-        {
-          "rank": 17,
-          "model": "Muse Wonder",
-          "slug": "meta/muse-wonder",
-          "vendor": "Meta",
-          "score": 44,
-          "context": 1048576,
-          "priceIn": 4,
-          "priceOut": 20
-        },
-        {
-          "rank": 18,
-          "model": "GPT-6 Sol",
-          "slug": "openai/gpt-6-sol",
-          "vendor": "OpenAI",
-          "score": 44,
-          "context": 1050000,
-          "priceIn": 2,
-          "priceOut": 10
-        },
-        {
-          "rank": 19,
-          "model": "Claude Opus 5",
-          "slug": "anthropic/claude-opus-5",
-          "vendor": "Anthropic",
-          "score": 44,
-          "context": 1000000,
-          "priceIn": 5,
-          "priceOut": 25
-        },
-        {
-          "rank": 20,
           "model": "Qwen4 Max",
           "slug": "qwen/qwen4-max",
           "vendor": "阿里巴巴",
-          "score": 43,
+          "score": 39,
           "context": 1000000,
           "priceIn": 1.4249999999999998,
           "priceOut": 4.2749999999999995
         },
         {
-          "rank": 21,
+          "rank": 15,
+          "model": "DeepSeek V4.1 Flash 1214",
+          "slug": "deepseek/deepseek-v4.1-flash-1214",
+          "vendor": "DeepSeek",
+          "score": 38,
+          "context": 1048576,
+          "priceIn": 0.034,
+          "priceOut": 0.6
+        },
+        {
+          "rank": 16,
+          "model": "DeepSeek V4.1 Flash 1214 (TEE)",
+          "slug": "deepseek/deepseek-v4.1-flash-1214:tee",
+          "vendor": "DeepSeek",
+          "score": 38,
+          "context": 1048576,
+          "priceIn": 0.55,
+          "priceOut": 1.4
+        },
+        {
+          "rank": 17,
+          "model": "Mistral 5 Flash",
+          "slug": "mistralai/mistral-5-flash",
+          "vendor": "Mistral",
+          "score": 37,
+          "context": 1048576,
+          "priceIn": 0.08399999999999999,
+          "priceOut": 0.24
+        },
+        {
+          "rank": 18,
+          "model": "Muse Ember 1.1",
+          "slug": "meta/muse-ember-1.1",
+          "vendor": "Meta",
+          "score": 37,
+          "context": 1048576,
+          "priceIn": 0.07,
+          "priceOut": 0.35
+        },
+        {
+          "rank": 19,
           "model": "GLM 5.4",
           "slug": "z-ai/glm-5.4",
           "vendor": "智谱 AI",
-          "score": 42,
+          "score": 37,
           "context": 1048576,
           "priceIn": 1.4,
           "priceOut": 4.4
         },
         {
-          "rank": 22,
+          "rank": 20,
           "model": "Step 5",
           "slug": "stepfun/step-5",
           "vendor": "阶跃星辰",
-          "score": 40,
+          "score": 36,
           "context": 1048576,
           "priceIn": 1,
           "priceOut": 2.7
         },
         {
-          "rank": 23,
+          "rank": 21,
           "model": "Amazon Ergo",
           "slug": "amazon/ergo-1.0",
           "vendor": "Amazon Ergo",
-          "score": 38,
+          "score": 35,
           "context": 1048576,
           "priceIn": 1,
           "priceOut": 3
         },
         {
-          "rank": 24,
+          "rank": 22,
           "model": "Amazon Ergo (TEE)",
           "slug": "amazon/ergo-1.0:tee",
           "vendor": "Amazon Ergo (TEE)",
-          "score": 38,
+          "score": 35,
           "context": 1048576,
-          "priceIn": 0.6375000000000001,
-          "priceOut": 1.9875
+          "priceIn": 0.85,
+          "priceOut": 2.65
         },
         {
-          "rank": 25,
+          "rank": 23,
           "model": "Claude Haiku 5.5",
           "slug": "anthropic/claude-haiku-5.5",
           "vendor": "Anthropic",
-          "score": 37,
+          "score": 34,
           "context": 1000000,
           "priceIn": 0.09999999999999999,
           "priceOut": 0.5
         },
         {
-          "rank": 26,
-          "model": "Muse Spark 1.3",
-          "slug": "meta/muse-spark-1.3",
-          "vendor": "Meta",
-          "score": 37,
-          "context": 1048576,
-          "priceIn": 1.25,
-          "priceOut": 4.25
-        },
-        {
-          "rank": 27,
-          "model": "Muse Ember",
-          "slug": "meta/muse-ember",
-          "vendor": "Meta",
-          "score": 36,
-          "context": 1048576,
-          "priceIn": 0.09999999999999999,
-          "priceOut": 0.5
-        },
-        {
-          "rank": 28,
-          "model": "Hy4",
-          "slug": "tencent/hy4",
-          "vendor": "腾讯",
-          "score": 35,
-          "context": 1048576,
-          "priceIn": 0.417,
-          "priceOut": 1.2505
-        },
-        {
-          "rank": 29,
+          "rank": 24,
           "model": "Grok 4.7",
           "slug": "x-ai/grok-4.7",
           "vendor": "SpaceXSI",
-          "score": 35,
+          "score": 34,
           "context": 500000,
           "priceIn": 2,
           "priceOut": 6
         },
         {
+          "rank": 25,
+          "model": "Mistral 5 Nano",
+          "slug": "mistralai/mistral-5-nano",
+          "vendor": "Mistral",
+          "score": 33,
+          "context": 1048576,
+          "priceIn": 0.041999999999999996,
+          "priceOut": 0.12
+        },
+        {
+          "rank": 26,
+          "model": "Hy4",
+          "slug": "tencent/hy4",
+          "vendor": "腾讯",
+          "score": 32,
+          "context": 1048576,
+          "priceIn": 0.417,
+          "priceOut": 1.2505
+        },
+        {
+          "rank": 27,
+          "model": "DeepSeek V4.1 Flash 1017",
+          "slug": "deepseek/deepseek-v4.1-flash-1017",
+          "vendor": "DeepSeek",
+          "score": 31,
+          "context": 1048576,
+          "priceIn": 0.098,
+          "priceOut": 0.29400000000000004
+        },
+        {
+          "rank": 28,
+          "model": "DeepSeek V4.1 Flash 1017 (TEE)",
+          "slug": "deepseek/deepseek-v4.1-flash-1017:tee",
+          "vendor": "DeepSeek",
+          "score": 31,
+          "context": 1048576,
+          "priceIn": 0.3,
+          "priceOut": 1.2
+        },
+        {
+          "rank": 29,
+          "model": "Ling 3.2 Flash",
+          "slug": "inclusionai/ling-3.2-flash",
+          "vendor": "InclusionAI",
+          "score": 29,
+          "context": 262144,
+          "priceIn": 0.3,
+          "priceOut": 0.8999999999999999
+        },
+        {
           "rank": 30,
-          "model": "Qwen3.8 Max (0902)",
-          "slug": "qwen/qwen3.8-max-0902",
-          "vendor": "阿里巴巴",
-          "score": 34,
-          "context": 1000000,
-          "priceIn": 2,
-          "priceOut": 6
+          "model": "ERNIE-5.5-Flash-Preview",
+          "slug": "baidu/ernie-5.5-flash-preview",
+          "vendor": "百度",
+          "score": 29,
+          "context": 1024000,
+          "priceIn": 0.28,
+          "priceOut": 1.13
         }
       ],
       "source": "openrouter",
